@@ -13,7 +13,21 @@
 .course-term{display:block;margin-top:12px;color:var(--muted);font-size:clamp(23px,3vw,34px);letter-spacing:-.4px}
 .materials-page .eyebrow a{text-decoration:none;display:inline-block;padding:8px 0}
 .materials-page .eyebrow a:hover{text-decoration:underline}
-.materials-status{margin:0;padding:38px 0;color:var(--muted)}
+.materials-page .page-head{padding-block:52px 38px}
+.materials-page .academic-section{padding-block:36px}
+.materials-page .document{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}
+.document h3{margin:0 0 6px}
+.document h3 a{margin:0;display:inline;font:inherit;text-decoration:none}
+.document h3 a:hover,.document h3 a:focus-visible{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px}
+.document p{margin:0}
+.document .file-info{font-size:13px;margin-top:4px}
+.document .download{font-size:14px;margin:0;white-space:nowrap;padding:6px 0;color:var(--accent)}
+.document .download span{display:inline-block;margin-right:3px}
+@media(max-width:760px){
+ .materials-page .page-head{padding-block:34px 30px}
+ .materials-page .academic-section{padding-block:28px}
+ .materials-page .document{gap:10px 24px}
+}
 </style></head>
 <body id="top"><a class="skip" href="#main">Saltar al contenido</a><header class="site-header" lang="en"><div class="wrap header-inner"><a class="monogram" href="index.html" aria-label="Ana Paulina Figueroa · Home">APF</a><button class="menu-toggle" aria-expanded="false" aria-controls="site-navigation">Menu</button><nav class="navigation" id="site-navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="teaching.html">Teaching</a><a href="talks.html">Talks</a><a href="events.html">Events</a><a href="art.html">Art</a><a href="course-materials.html" aria-current="location">Course materials</a></nav></div></header>
 <main class="wrap materials-page" id="main">
@@ -21,5 +35,25 @@
   <p class="eyebrow"><a href="course-materials.html" lang="en"><span aria-hidden="true">← </span>Course materials</a></p>
   <h1>Matemáticas discretas <span class="course-term">Primavera 2027</span></h1>
 </header>
-<p class="materials-status">Aún no hay materiales publicados para este curso.</p>
+<section class="academic-section" aria-labelledby="programa">
+<header><h2 id="programa">Programa</h2></header>
+<div class="section-body"><article class="entry document">
+  <div><h3><a href="temario-matematicas-discretas.pdf">Temario detallado</a></h3>
+  <p>Departamento de Matemáticas, ITAM</p><p class="file-info">PDF · 4 páginas</p></div>
+  <a class="download" href="temario-matematicas-discretas.pdf" download aria-label="Descargar Temario detallado en PDF"><span aria-hidden="true">↓</span> Descargar</a>
+</article></div>
+</section>
+<section class="academic-section" aria-labelledby="textos">
+<header><h2 id="textos">Textos de apoyo</h2></header>
+<div class="section-body"><article class="entry document">
+  <div><h3><a href="numeros-complejos-y-polinomios.pdf">Números complejos y polinomios</a></h3>
+  <p>Javier Alfaro Pastor y Marcela González Peláez · 2005</p><p class="file-info">PDF · 100 páginas</p></div>
+  <a class="download" href="numeros-complejos-y-polinomios.pdf" download aria-label="Descargar Números complejos y polinomios en PDF"><span aria-hidden="true">↓</span> Descargar</a>
+</article>
+<article class="entry document">
+  <div><h3><a href="teoria-combinatoria.pdf">Teoría combinatoria</a></h3>
+  <p>José Heber Nieto Said · 1996</p><p class="file-info">PDF · 131 páginas</p></div>
+  <a class="download" href="teoria-combinatoria.pdf" download aria-label="Descargar Teoría combinatoria en PDF"><span aria-hidden="true">↓</span> Descargar</a>
+</article></div>
+</section>
 </main><footer class="site-footer" lang="en"><div class="wrap footer-inner"><p>© Ana Paulina Figueroa · Mathematics &amp; photography</p><p><a href="mailto:ana.figueroa@itam.mx">ana.figueroa@itam.mx</a></p><a class="back-top" href="#top">Back to top ↑</a></div></footer></body></html>
